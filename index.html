@@ -1,1 +1,80 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+
+        <!-- Header -->
+        <div class="header">
+            <h2>✦ Calculator</h2>
+            <button id="themeToggle" class="theme-btn">☀️</button>
+        </div>
+
+        <!-- Display -->
+        <div class="display">
+            <div id="previousDisplay" class="previous"></div>
+            <div id="currentDisplay" class="current">0</div>
+        </div>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button class="action" data-action="clear">AC</button>
+            <button class="action" data-action="delete">DEL</button>
+            <button class="operator" data-action="percent">%</button>
+            <button class="operator" data-operator="/">÷</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+            <button class="operator" data-operator="*">×</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+            <button class="operator" data-operator="-">−</button>
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+            <button class="operator" data-operator="+">+</button>
+
+            <button data-action="sign">+/-</button>
+            <button data-number="0" class="zero">0</button>
+            <button data-number=".">.</button>
+            <button class="equal" data-action="calculate">=</button>
+
+        </div>
+
+        <!-- History -->
+        <div class="history">
+            <h3>Calculation History</h3>
+            <ul id="historyList">
+                <li class="empty-history">No calculations yet</li>
+            </ul>
+            <button id="clearHistory" class="history-btn">
+                Clear History
+            </button>
+        </div>
+
+        <div class="footer">
+            Premium Calculator © 2026
+        </div>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
